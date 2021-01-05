@@ -1,7 +1,7 @@
 This page compiles a random assortment of useful tips and tricks for using VIVO with Docker
 
 ## Remove Docker caches
-If you aren't seeing expected code or dependency updates, try removing Docker's caches before composing. 
+If you aren't seeing expected code or dependency updates, try removing Docker's caches before composing.   
 `docker-compose up -d --build --force-recreate --renew-anon-volumes`
 
 ## Login to Docker shell
